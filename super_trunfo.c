@@ -88,9 +88,9 @@ int main(){
     getchar();
 
     //Exibindo dados das cartas no terminal
-    printf("Carta 1:\nEstado: %c\nCodigo: %s\nNome da cidade: %s\nPopulacao: %d\nArea: %.2f\nPIB: %.2f bilhões de reais\nNumero de pontos turisticos: %d",letraCidade1, codigoCidade1, nomeCidade1, populacaoCidade1, areaCidade1, pibCidade1, nPontosTuristicosCidade1);
+    printf("Carta 1:\nEstado: %c\nCodigo: %s\nNome da cidade: %s\nPopulacao: %d\nArea: %.2f km²\nPIB: %.2f bilhões de reais\nNumero de pontos turisticos: %d",letraCidade1, codigoCidade1, nomeCidade1, populacaoCidade1, areaCidade1, pibCidade1, nPontosTuristicosCidade1);
     printf("\n\n");
-    printf("Carta 2:\nEstado: %c\nCodigo: %s\nNome da cidade: %s\nPopulacao: %d\nArea: %.2f\nPIB: %.2f bilhões de reais\nNumero de pontos turisticos: %d",letraCidade2, codigoCidade2, nomeCidade2, populacaoCidade2, areaCidade2, pibCidade2, nPontosTuristicosCidade2);
+    printf("Carta 2:\nEstado: %c\nCodigo: %s\nNome da cidade: %s\nPopulacao: %d\nArea: %.2f km²\nPIB: %.2f bilhões de reais\nNumero de pontos turisticos: %d",letraCidade2, codigoCidade2, nomeCidade2, populacaoCidade2, areaCidade2, pibCidade2, nPontosTuristicosCidade2);
 
     return 0;
 }
